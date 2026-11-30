@@ -615,10 +615,10 @@
     },
     {
       "name": "Tournoi du Père Noël 2026",
-      "date": "Dec 26–30, 2026",
+      "date": "Dec 27–30, 2026",
       "city": "Montréal, QC",
       "format": "Classical",
-      "link": "",
+      "link": "https://www.fqechecs.qc.ca/fqe/content.php?Id=16693",
       "status": "Planned",
       "status_en": "Planned"
     },
@@ -654,7 +654,7 @@
       "date": "Feb 7, 2027",
       "city": "Montréal, QC",
       "format": "Rapid",
-      "link": "",
+      "link": "https://chess-math.org/event/qualification-tournament-2026-2027",
       "status": "Planned",
       "status_en": "Planned"
     },
@@ -663,7 +663,7 @@
       "date": "Feb 19–21, 2027",
       "city": "Québec, QC",
       "format": "Classical",
-      "link": "",
+      "link": "https://www.fqechecs.qc.ca/fqe/content.php?Id=10486",
       "status": "Planned",
       "status_en": "Planned"
     },
@@ -677,11 +677,11 @@
       "status_en": "Registered"
     },
     {
-      "name": "Le 49e Championnat ouvert d'échecs de la Mauricie",
-      "date": "March 2027",
+      "name": "50e Championnat ouvert d'échecs de la Mauricie",
+      "date": "Mar 19–21, 2027",
       "city": "Trois-Rivières",
       "format": "Classical",
-      "link": "",
+      "link": "https://www.fqechecs.qc.ca/boutique/tournois/tarifs.php?Id=116",
       "status": "Planned",
       "status_en": "Planned"
     },
@@ -689,26 +689,26 @@
       "name": "Tournoi de qualification #3 (AEM)",
       "date": "Apr 4, 2027",
       "city": "Montréal, QC",
-      "format": "Classical",
-      "link": "",
+      "format": "Rapid",
+      "link": "https://chess-math.org/event/qualification-tournament-2026-2027",
       "status": "Planned",
       "status_en": "Planned"
     },
     {
       "name": "Le Tournoi Germain Laplante",
-      "date": "April 2027",
+      "date": "Apr 9–11, 2027",
       "city": "Chambly",
       "format": "Classical",
-      "link": "",
+      "link": "https://www.fqechecs.qc.ca/fqe/content.php?Id=10486",
       "status": "Planned",
       "status_en": "Planned"
     },
     {
-      "name": "Défi Échiquéen du Québec",
+      "name": "Défi échiquéen du Québec 2027 (Quebec Chess Challenge)",
       "date": "Apr 18, 2027",
       "city": "Laval, QC",
       "format": "Rapid",
-      "link": "",
+      "link": "https://chess-math.org/2027-qc-challenge",
       "status": "Planned",
       "status_en": "Planned"
     },
@@ -726,7 +726,7 @@
       "date": "May 14–16, 2027",
       "city": "Granby",
       "format": "Classical",
-      "link": "",
+      "link": "https://www.fqechecs.qc.ca/fqe/content.php?Id=10486",
       "status": "Planned",
       "status_en": "Planned"
     },
@@ -735,7 +735,7 @@
       "date": "Jun 25–27, 2027",
       "city": "Laval",
       "format": "Classical",
-      "link": "",
+      "link": "https://www.fqechecs.qc.ca/fqe/content.php?Id=10486",
       "status": "Planned",
       "status_en": "Planned"
     },
@@ -744,7 +744,7 @@
       "date": "Jul 20–25, 2027",
       "city": "Longueuil",
       "format": "Classical",
-      "link": "",
+      "link": "https://www.fqechecs.qc.ca/fqe/content.php?Id=10486",
       "status": "Planned",
       "status_en": "Planned"
     }
