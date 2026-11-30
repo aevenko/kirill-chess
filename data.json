@@ -592,18 +592,19 @@
       "place": "27–30 of 38",
       "place_tag": "place-other",
       "link": "https://www.chessroster.com/tournaments/drE1IaQbnU6i/reports?section=0"
-    }
-  ],
-  "tournaments_upcoming": [
+    },
     {
-      "name": "Grand Tour Jeunesse du Québec · Phase 1 (Tour de la Réussite)",
+      "name": "Grand Tour Jeunesse du Québec · Phase 1 (Tour de la Réussite), M14",
       "date": "Nov 29, 2026",
       "city": "Montréal, QC",
       "format": "Rapid",
-      "link": "https://www.tourdelareussite.org/grand-tour",
-      "status": "Registered",
-      "status_en": "Registered"
-    },
+      "score": "4.5 / 5",
+      "place": "1 of 29",
+      "place_tag": "place-1",
+      "link": "https://www.chessroster.com/tournaments/cCLQ32coHCdf/reports?reportType=standings"
+    }
+  ],
+  "tournaments_upcoming": [
     {
       "name": "Tournoi de qualification #1 (AEM)",
       "date": "Dec 13, 2026",
