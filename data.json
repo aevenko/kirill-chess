@@ -14,8 +14,8 @@
   "ratings": [
     {
       "org": "FIDE",
-      "value": 1849,
-      "delta": "-1",
+      "value": 1830,
+      "delta": "-19",
       "direction": "down",
       "link": "https://ratings.fide.com/profile/2666243"
     },
@@ -42,8 +42,8 @@
     }
   ],
   "hero_stats": {
-    "fide_rating": 1849,
-    "fide_delta": "-1",
+    "fide_rating": 1830,
+    "fide_delta": "-19",
     "cfc_rating": 1962,
     "age": 13,
     "since_year": 2018
@@ -69,8 +69,8 @@
     "games_rapid": 102,
     "games_blitz": 38,
     "games_federation": 342,
-    "games_updated": "2026-11-23",
-    "games_sources_note": "FQÉ (lente 181 / rapide 97 / blitz 38) + внешние турниры CFC (21 классика, 5 рапид). Партии CMA не считаются. Сверено 2026-11-23.",
+    "games_updated": "2026-11-30",
+    "games_sources_note": "FQÉ (lente 181 / rapide 97 / blitz 38) + внешние турниры CFC (21 классика, 5 рапид). Партии CMA не считаются. Сверено 2026-11-30.",
     "own_words": {
       "title_en": "In Kirill's Own Words",
       "title_ru": "Кирилл о себе",
@@ -1135,14 +1135,14 @@
     "email": "a.evenko@gmail.com"
   },
   "sources": {
-    "checked_at": "2026-11-23",
+    "checked_at": "2026-11-30",
     "fide": null,
     "cfc": {
       "url": "https://www.chess.ca/en/ratings/p/?id=187189",
-      "updated": "2026-11-19",
-      "regular": 1999,
+      "updated": "2026-11-26 evening",
+      "regular": 1962,
       "quick": 1690,
-      "games_regular": 91,
+      "games_regular": 96,
       "games_quick": 36,
       "external_events": [
         {
