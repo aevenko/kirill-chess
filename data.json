@@ -21,15 +21,15 @@
     },
     {
       "org": "CFC (Chess Canada)",
-      "value": 1962,
-      "delta": "-37",
-      "direction": "down",
+      "value": 1999,
+      "delta": "+37",
+      "direction": "up",
       "link": "https://www.chess.ca/en/ratings/p/?id=187189"
     },
     {
       "org": "FQÉ (Québec)",
-      "value": 1848,
-      "delta": "-26",
+      "value": 1842,
+      "delta": "-6",
       "direction": "down",
       "link": "https://www.fqechecs.qc.ca/membres/index.php?Id=109477"
     },
@@ -44,7 +44,7 @@
   "hero_stats": {
     "fide_rating": 1830,
     "fide_delta": "-19",
-    "cfc_rating": 1962,
+    "cfc_rating": 1999,
     "age": 13,
     "since_year": 2018
   },
